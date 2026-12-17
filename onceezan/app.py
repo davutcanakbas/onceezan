@@ -5,6 +5,7 @@ from __future__ import annotations
 import ctypes
 import logging
 import logging.handlers
+import os
 import subprocess
 import sys
 import threading
@@ -114,9 +115,10 @@ class App:
 
     def quit(self) -> None:
         if self._quitting:
-            return
+            os._exit(0)
         self._quitting = True
         log.info("Kapanıyor")
+        threading.Thread(target=self._force_exit, name="onceezan-exit", daemon=True).start()
         try:
             self.scheduler.stop()
             self.scheduler.join(timeout=2)
@@ -131,7 +133,15 @@ class App:
             self.icon.stop()
         except Exception:
             log.exception("Simge kapanmadı")
-        self.root.destroy()
+        try:
+            self.root.destroy()
+        except Exception:
+            log.exception("Pencere kapanmadı")
+        os._exit(0)
+
+    def _force_exit(self) -> None:
+        time.sleep(3)
+        os._exit(0)
 
     def locate(self) -> None:
         self.ui.set_locate_enabled(False)

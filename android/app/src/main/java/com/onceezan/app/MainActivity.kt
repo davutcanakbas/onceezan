@@ -172,7 +172,7 @@ class MainActivity : AppCompatActivity() {
         prefs.latitude = if (useGps) gpsLat else selected.lat
         prefs.longitude = if (useGps) gpsLon else selected.lon
         prefs.fadeDownSeconds = number(R.id.downInput, 5, 5, 180)
-        prefs.quietMinutes = number(R.id.quietInput, 4, 3, 30)
+        prefs.quietMinutes = number(R.id.quietInput, 2, 1, 30)
         prefs.fadeUpSeconds = number(R.id.upInput, 5, 5, 180)
         prefs.enabled = findViewById<MaterialSwitch>(R.id.enabledSwitch).isChecked
         prefs.startOnBoot = findViewById<CheckBox>(R.id.bootBox).isChecked

@@ -45,7 +45,7 @@ class Settings:
     lat: float | None = None
     lon: float | None = None
     fade_down_seconds: int = 5
-    quiet_minutes: int = 4
+    quiet_minutes: int = 2
     fade_up_seconds: int = 5
     prayers: dict[str, bool] = field(default_factory=lambda: {key: True for key, _label in PRAYERS})
     start_with_windows: bool = True
@@ -101,7 +101,7 @@ class Settings:
             lat=lat,
             lon=lon,
             fade_down_seconds=_clamp(data.get("fade_down_seconds"), 5, 5, 180),
-            quiet_minutes=_clamp(data.get("quiet_minutes"), 4, 3, 30),
+            quiet_minutes=_clamp(data.get("quiet_minutes"), 2, 1, 30),
             fade_up_seconds=_clamp(data.get("fade_up_seconds"), 5, 5, 180),
             prayers=prayers,
             start_with_windows=bool(data.get("start_with_windows", True)),

@@ -33,8 +33,8 @@ class Prefs(context: Context) {
         set(value) = prefs.edit().putInt("fade_down", value.coerceIn(5, 180)).apply()
 
     var quietMinutes: Int
-        get() = prefs.getInt("quiet", 4).coerceIn(3, 30)
-        set(value) = prefs.edit().putInt("quiet", value.coerceIn(3, 30)).apply()
+        get() = prefs.getInt("quiet", 2).coerceIn(1, 30)
+        set(value) = prefs.edit().putInt("quiet", value.coerceIn(1, 30)).apply()
 
     var fadeUpSeconds: Int
         get() = prefs.getInt("fade_up", 5).coerceIn(5, 180)

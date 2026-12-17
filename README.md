@@ -1,38 +1,35 @@
 # Önce Ezan
 
-Kafedeki bilgisayarda ezandan 5 saniye önce sesi azaltır. Ezan anında şarkıyı durdurur. Ezan bitince 5 saniyede eski sesine çıkar. Şarkıyı durduramazsa bilgisayarın sesini kapatır.
+Ezandan 5 saniye önce ses azalır. Ezan anında şarkı durur. Bitince 5 saniyede eski sesine döner. Şarkı durmazsa bilgisayarın sesi kapanır.
 
-Uygulama saatın yanındaki gizli simgelerde, arkada çalışır.
+Windows ve Android'de arkada çalışır.
 
-## İşletmeye kurmak
+## Windows
 
-1. `paketle.bat` dosyasını çalıştır. Bu, `dist\onceezan_setup.exe` dosyasını hazırlar.
-2. O dosyayı işletmenin bilgisayarına kopyala.
-3. İşletmede `onceezan_setup.exe` dosyasına çift tıkla. Yönetici istemez.
+`paketle.bat` çalışınca `dist\onceezan_setup.exe` çıkar. Onu kur. Yönetici istemez.
 
-Pencere açılınca **Konumumu kullan** de. Windows konum izni sorarsa izin ver. İzin verilmezse il ve ilçe seç. **Kaydet**'e bas.
+1. **Konumumu kullan** de. Windows izin isterse ver. Vermezsen il ve ilçe seç.
+2. **Kaydet**'e bas.
 
-Simge, saatin yanındaki yukarı bakan oka tıklayınca görünür. Pencereyi kapatmak uygulamayı kapatmaz; arkada kalır. Tamamen çıkmak için simgeye sağ tıklayıp **Çıkış** de.
+Simge saatin yanındaki yukarı oktadır. Pencereyi kapatmak uygulamayı kapatmaz. Çıkmak için simgeye sağ tıkla, **Çıkış** de.
 
-**Şimdi dene** sesin nasıl azalıp açılacağını dinletir. Yaklaşık 15 saniye sürer.
+**Şimdi dene**, sesin nasıl değişeceğini 15 saniyede gösterir.
 
-## Ne zaman
+## Süreler
 
-Varsayılan:
+- Ezandan 5 saniye önce ses azalır.
+- Şarkı 2 dakika durur. Süreyi 1 ile 30 dakika arasında değiştirirsin.
+- Sonra ses 5 saniyede eski haline çıkar.
 
-- Ezandan **5 saniye** önce ses azalır.
-- Ezan anında şarkı durur. Varsayılan **4 dakika**, ezan bitsin diye. Daha uzun dursun dersen bunu değiştirirsin.
-- Ezan bitince ses **5 saniyede** eski haline çıkar.
+Sabah, öğle, ikindi, akşam ve yatsı. Güneş vakti yok. İstemediğin vakti kapatabilirsin.
 
-Sabah, öğle, ikindi, akşam ve yatsı ayrı ayrı kapatılabilir. Güneş vakti ezan değildir, listede yoktur.
+Vakitler Diyanet hesabıyla bulunur. İnternet varsa o ayın listesi bir kez iner. Yoksa bilgisayar hesaplar. Diyanet listesiyle fark çoğu zaman bir dakikayı geçmez.
 
-Vakitler Diyanet yöntemiyle hesaplanır. İnternet varsa o ayın cetveli bir kez indirilir. İnternet yoksa aynı hesap bilgisayarda yapılır. Resmi cetvelle fark çoğu zaman bir dakikayı geçmez.
+Saat doğru olmalı. Saat dilimi Türkiye.
 
-Bilgisayar saati doğru olmalı. Saat dilimi Türkiye (UTC+3) olsun.
+## Kaynaktan çalıştırmak
 
-## Bilgisayarda kendin çalıştırmak
-
-Windows 10 veya 11 ve Python 3.12 gerekir.
+Windows 10 veya 11, Python 3.12.
 
 ```bat
 python -m venv .venv
@@ -40,16 +37,15 @@ python -m venv .venv
 .venv\Scripts\pythonw OnceEzan.pyw
 ```
 
-Ayarlar `%APPDATA%\OnceEzan\ayarlar.json` içindedir. Bir sorun olursa aynı klasördeki `onceezan.log` dosyasına bak.
+Ayarlar `%APPDATA%\OnceEzan\ayarlar.json` dosyasında. Bir sorun olursa aynı klasördeki `onceezan.log` dosyasına bak.
 
 ## Android
 
-Telefonda aynı işi yapan sürüm `dist\OnceEzan.apk` dosyasıdır. Play Store gerekmez; siteye bu dosyayı koyup indirten kişiye şunu söyle:
+`dist\OnceEzan.apk` dosyasını telefona kur. Play Store gerekmez.
 
-1. APK'yı indirip aç.
-2. Bilinmeyen uygulamalara bu kaynaktan izin ver.
+1. APK'yı aç.
+2. Bu kaynaktan yüklemeye izin ver.
 3. İl ve ilçe seç, **Kaydet**'e bas.
-4. Bildirim, tam zamanlı alarm ve bildirim erişimini aç. Bildirim erişimi mesajları okumaz; yalnızca çalan müziği durdurur.
-5. Telefonun saati ve saat dilimi doğru olsun.
+4. Bildirim, tam zamanlı alarm ve bildirim erişimini aç.
 
-Uygulamanın internet izni yoktur. Vakitler telefonda hesaplanır. Konum izni isteğe bağlıdır; verilmezse il ve ilçe yeter.
+Çalan şarkıyı durdurur, bitince devam ettirir. İnternet kullanmaz. Konum şart değil.

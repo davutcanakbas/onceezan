@@ -15,7 +15,7 @@ class ConfigTests(unittest.TestCase):
                 lat=40.99,
                 lon=29.03,
                 fade_down_seconds=999,
-                quiet_minutes=1,
+                quiet_minutes=0,
                 location_mode="manual",
             )
             save_settings(settings, path)
@@ -23,7 +23,7 @@ class ConfigTests(unittest.TestCase):
             self.assertEqual(loaded.il, "İstanbul")
             self.assertEqual(loaded.ilce, "Kadıköy")
             self.assertEqual(loaded.fade_down_seconds, 180)
-            self.assertEqual(loaded.quiet_minutes, 3)
+            self.assertEqual(loaded.quiet_minutes, 1)
             self.assertTrue(loaded.located)
             self.assertTrue(loaded.prayers["asr"])
 

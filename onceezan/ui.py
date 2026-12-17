@@ -120,10 +120,10 @@ class SettingsWindow:
         controls = ttk.Frame(body)
         controls.grid(row=7, column=0, sticky="ew")
         self.fade_down_var = tk.StringVar(value="5")
-        self.quiet_var = tk.StringVar(value="4")
+        self.quiet_var = tk.StringVar(value="2")
         self.fade_up_var = tk.StringVar(value="5")
         self._spin(controls, 0, "Ezandan önce", self.fade_down_var, 5, 180, "sn")
-        self._spin(controls, 1, "Şarkı durur", self.quiet_var, 3, 30, "dk")
+        self._spin(controls, 1, "Şarkı durur", self.quiet_var, 1, 30, "dk")
         self._spin(controls, 2, "Eski sese çıkış", self.fade_up_var, 5, 180, "sn")
 
         self._section(body, 9, "Hangi ezanlar")
@@ -226,7 +226,7 @@ class SettingsWindow:
             "gps_lat": self.gps_lat,
             "gps_lon": self.gps_lon,
             "fade_down_seconds": self._number(self.fade_down_var, 5, 5, 180),
-            "quiet_minutes": self._number(self.quiet_var, 4, 3, 30),
+            "quiet_minutes": self._number(self.quiet_var, 2, 1, 30),
             "fade_up_seconds": self._number(self.fade_up_var, 5, 5, 180),
             "prayers": {key: bool(variable.get()) for key, variable in self.prayer_vars.items()},
             "start_with_windows": bool(self.startup_var.get()),
@@ -284,7 +284,7 @@ class SettingsWindow:
             return
         label, start = upcoming
         fade = self._number(self.fade_down_var, 5, 5, 180)
-        quiet = self._number(self.quiet_var, 4, 3, 30)
+        quiet = self._number(self.quiet_var, 2, 1, 30)
         rise = self._number(self.fade_up_var, 5, 5, 180)
         begin = start - timedelta(seconds=fade)
         reopen = start + timedelta(minutes=quiet)

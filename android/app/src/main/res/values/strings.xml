@@ -22,7 +22,7 @@
     <string name="ilce">İlçe</string>
     <string name="listener_title">Müzik durdurma</string>
     <string name="listener_body">Açılan sayfada Önce Ezan\'ı etkinleştir. Çalan müziği durdurur, bitince devam ettirir.</string>
-    <string name="source">Kaynak kodu herkese açık.</string>
+    <string name="source">Kaynak kodu tamamen açık. İstersen github.com/davutcanakbas/onceezan adresine bakabilirsin.</string>
     <string name="channel_name">Önce Ezan</string>
     <string name="notif_down">Ses azalıyor</string>
     <string name="notif_quiet">Şarkı durdu</string>
