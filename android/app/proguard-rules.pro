@@ -1,0 +1,4 @@
+-keep class com.onceezan.app.QuietService { *; }
+-keep class com.onceezan.app.MediaBridge { *; }
+-keep class com.onceezan.app.AlarmReceiver { *; }
+-keep class com.onceezan.app.BootReceiver { *; }

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OnceEzan" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/header</item>
+        <item name="colorOnPrimary">@color/on_header</item>
+        <item name="android:statusBarColor">@color/header</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:filterTouchesWhenObscured">true</item>
+    </style>
+</resources>

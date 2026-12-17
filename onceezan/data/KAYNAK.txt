@@ -1,0 +1,7 @@
+İl ve ilçe koordinatları: BuNickTamYirmiHarfli/turkey-cities-districts-json
+(OpenStreetMap tabanlı topluluk verisi).
+
+Namaz vakitleri: Diyanet İşleri Başkanlığı yöntemi.
+Fecir 18°, yatsı 17°, ikindi standart gölge katsayısı.
+Dakika düzeltmeleri Aladhan yöntem 13 ile aynıdır.
+İnternet varsa o ayın vakitleri bir kez indirilir; yoksa aynı hesap bu bilgisayarda yapılır.

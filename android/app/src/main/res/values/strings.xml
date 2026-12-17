@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Önce Ezan</string>
+    <string name="intro">Ezandan 5 saniye önce ses azalır. Ezan anında şarkı durur. Bitince 5 saniyede eski sesine çıkar. Arama sesine dokunulmaz.</string>
+    <string name="status_need_place">İl ve ilçe seçip Kaydet\'e bas.</string>
+    <string name="status_saved">Kaydedildi. Sonraki ezan için alarm kuruldu.</string>
+    <string name="status_need_prayer">En az bir ezan açık kalsın.</string>
+    <string name="status_preview">Deneme. Ses azalacak, şarkı duracak, sonra eski sesine çıkacak.</string>
+    <string name="status_no_location">Kayıtlı konum yok. İl ve ilçe seç.</string>
+    <string name="locate">Konumumu kullan</string>
+    <string name="save">Kaydet</string>
+    <string name="preview">Şimdi dene</string>
+    <string name="listener">Müzik durdurma izni</string>
+    <string name="alarm">Tam zamanlı alarm</string>
+    <string name="notify">Bildirim izni</string>
+    <string name="boot">Telefon açılınca devam et</string>
+    <string name="enabled">Açık</string>
+    <string name="fade_down">Ezandan önce (saniye)</string>
+    <string name="quiet">Şarkı durur (dakika)</string>
+    <string name="fade_up">Eski sese çıkış (saniye)</string>
+    <string name="il">İl</string>
+    <string name="ilce">İlçe</string>
+    <string name="listener_title">Müzik durdurma</string>
+    <string name="listener_body">Açılan sayfada Önce Ezan\'ı etkinleştir. Çalan müziği durdurur, bitince devam ettirir.</string>
+    <string name="source">Kaynak kodu herkese açık.</string>
+    <string name="channel_name">Önce Ezan</string>
+    <string name="notif_down">Ses azalıyor</string>
+    <string name="notif_quiet">Şarkı durdu</string>
+    <string name="notif_up">Ses eski haline çıkıyor</string>
+</resources>

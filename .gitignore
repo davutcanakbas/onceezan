@@ -1,0 +1,15 @@
+.venv/
+.wrangler/
+build/
+dist/
+__pycache__/
+*.pyc
+onceezan.ico
+site/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/*.jks
+android/*.keystore
