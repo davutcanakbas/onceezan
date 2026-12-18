@@ -1,0 +1,3 @@
+/* Shown by macOS when the app asks where the Mac is. */
+"NSLocationWhenInUseUsageDescription" = "Your location is only used to pick the place you are in.";
+"NSLocationUsageDescription" = "Your location is only used to pick the place you are in.";

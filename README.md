@@ -2,7 +2,7 @@
 
 Ezandan 5 saniye önce ses azalır. Ezan anında şarkı durur. Bitince 5 saniyede eski sesine döner. Şarkı durmazsa bilgisayarın sesi kapanır.
 
-Windows ve Android'de arkada çalışır.
+Windows, Android ve Mac'te arkada çalışır.
 
 ## Windows
 
@@ -49,3 +49,19 @@ Ayarlar `%APPDATA%\OnceEzan\ayarlar.json` dosyasında. Bir sorun olursa aynı kl
 4. Bildirim, tam zamanlı alarm ve bildirim erişimini aç.
 
 Çalan şarkıyı durdurur, bitince devam ettirir. İnternet kullanmaz. Konum şart değil.
+
+## Mac
+
+macOS 14.2 veya üstü. Kaynak `macos` klasöründedir. Xcode 26 gerekir.
+
+```bash
+cd macos
+scripts/build-app.sh
+```
+
+`build/Önce Ezan.app` çıkar. Uygulamalar klasörüne taşı ve aç.
+
+1. Şehrini ara ya da **Konumumu kullan** de.
+2. Şarkının durması için Erişilebilirlik iznini ver. Vermezsen yalnızca ses kapanır.
+
+Simge menü çubuğundadır. Türkiye dışında da çalışır, hesap yöntemi ülkeye göre seçilir. Türkçe, İngilizce, Arapça, Almanca ve Fransızca. Ayrıntılar `macos/README.md` dosyasında.

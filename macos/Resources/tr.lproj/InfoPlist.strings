@@ -1,0 +1,3 @@
+/* Shown by macOS when the app asks where the Mac is. */
+"NSLocationWhenInUseUsageDescription" = "Konumun yalnızca bulunduğun yeri seçmek için kullanılır.";
+"NSLocationUsageDescription" = "Konumun yalnızca bulunduğun yeri seçmek için kullanılır.";
